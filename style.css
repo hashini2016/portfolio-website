@@ -1184,3 +1184,552 @@ body {
     margin-bottom: 18px;
 }
 
+
+/* =========================================
+   GRAPHIC DESIGNS PAGE
+========================================= */
+
+.designs-page {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding-top: 70px;
+    background: #f8f9fa;
+    color: #222;
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+}
+
+.designs-page *,
+.designs-page *::before,
+.designs-page *::after {
+    box-sizing: border-box;
+}
+
+.designs-page img {
+    max-width: 100%;
+}
+
+
+/* =========================================
+   HEADER
+========================================= */
+
+.designs-page .design-navbar {
+    height: 70px;
+    padding: 10px 0;
+    background: #fff !important;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+    z-index: 1000;
+}
+
+.designs-page .design-navbar .container {
+    display: flex;
+    align-items: center;
+}
+
+.designs-page .design-navbar .navbar-brand {
+    padding: 0;
+    margin: 0;
+}
+
+.designs-page .design-navbar .navbar-brand img {
+    height: 38px;
+    width: auto;
+    object-fit: contain;
+}
+
+.designs-page .design-navbar .navbar-nav {
+    align-items: center;
+}
+
+.designs-page .design-navbar .nav-link {
+    font-size: 16px;
+    font-weight: 500;
+    margin-left: 15px;
+    color: #777 !important;
+    transition: color 0.3s ease;
+}
+
+.designs-page .design-navbar .nav-link:hover,
+.designs-page .design-navbar .nav-link.active {
+    color: #d6c900 !important;
+}
+
+.designs-page .design-navbar .navbar-toggler {
+    border: none;
+    outline: none;
+    box-shadow: none;
+}
+
+
+/* =========================================
+   HERO SECTION
+========================================= */
+
+.designs-page .design-hero {
+    background: #f8f9fa;
+    padding: 75px 0 65px;
+    text-align: center;
+    overflow: hidden;
+}
+
+.designs-page .hero-label {
+    display: inline-block;
+    color: #b89d00;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 18px;
+}
+
+.designs-page .design-hero h1 {
+    font-size: 48px;
+    font-weight: 800;
+    letter-spacing: -1.5px;
+    color: #222;
+    margin-bottom: 15px;
+}
+
+.designs-page .design-hero h1 span {
+    color: #d6b900;
+}
+
+.designs-page .design-hero p {
+    font-size: 15px;
+    font-weight: 400;
+    color: #777;
+    margin-bottom: 0;
+}
+
+.designs-page .hero-decoration {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 7px;
+    margin-top: 28px;
+}
+
+.designs-page .hero-decoration span {
+    display: block;
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: #e4c400;
+}
+
+.designs-page .hero-decoration span:nth-child(2) {
+    width: 28px;
+    border-radius: 10px;
+}
+
+
+/* =========================================
+   GALLERY
+========================================= */
+
+.designs-page .design-gallery {
+    padding: 35px 0 85px;
+    background: #f8f9fa;
+}
+
+.designs-page .design-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
+
+/* =========================================
+   DESIGN CARDS
+========================================= */
+
+.designs-page .design-card {
+    min-width: 0;
+    background: #fff;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.045);
+    transition: transform 0.35s ease,
+                box-shadow 0.35s ease;
+}
+
+.designs-page .design-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.10);
+}
+
+
+/* =========================================
+   IMAGE
+========================================= */
+
+.designs-page .design-image {
+    position: relative;
+    width: 100%;
+    height: 345px;
+    overflow: hidden;
+    background: #fff;
+    cursor: pointer;
+}
+
+.designs-page .design-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: center;
+    background: #fff;
+    transition: transform 0.4s ease;
+}
+
+.designs-page .design-card:hover .design-image img {
+    transform: scale(1.035);
+}
+
+
+/* =========================================
+   IMAGE HOVER
+========================================= */
+
+.designs-page .image-hover {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 85px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    padding-bottom: 18px;
+    background: linear-gradient(
+        to top,
+        rgba(0, 0, 0, 0.55),
+        transparent
+    );
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.designs-page .design-card:hover .image-hover {
+    opacity: 1;
+}
+
+.designs-page .image-hover span {
+    display: inline-block;
+    color: #222;
+    background: #d6b900;
+    padding: 8px 17px;
+    border-radius: 25px;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+
+/* =========================================
+   FOOTER
+========================================= */
+
+.designs-page .footer {
+    width: 100%;
+    background: #222;
+    padding: 28px 15px;
+    text-align: center;
+}
+
+.designs-page .footer p {
+    color: #888;
+    font-size: 14px;
+    margin: 0;
+}
+
+
+/* =========================================
+   LIGHTBOX
+========================================= */
+
+.designs-page .design-lightbox {
+    position: fixed;
+    inset: 0;
+    z-index: 2000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 55px 85px;
+    background: rgba(0, 0, 0, 0.94);
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease,
+                visibility 0.3s ease;
+}
+
+.designs-page .design-lightbox.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+.designs-page .lightbox-inner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    max-width: 900px;
+    max-height: 90vh;
+    transform: scale(0.94);
+    transition: transform 0.3s ease;
+}
+
+.designs-page .design-lightbox.active .lightbox-inner {
+    transform: scale(1);
+}
+
+.designs-page .lightbox-inner img {
+    display: block;
+    max-width: 100%;
+    max-height: 76vh;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    border-radius: 5px;
+    background: #fff;
+    box-shadow: 0 10px 50px rgba(0, 0, 0, 0.3);
+}
+
+
+/* =========================================
+   LIGHTBOX CAPTION
+========================================= */
+
+.designs-page .lightbox-caption {
+    text-align: center;
+    margin-top: 15px;
+}
+
+.designs-page .lightbox-caption span {
+    display: block;
+    font-size: 11px;
+    font-weight: 600;
+    color: #e4c400;
+    letter-spacing: 2px;
+    margin-bottom: 6px;
+}
+
+.designs-page .lightbox-caption p {
+    font-size: 14px;
+    color: #fff;
+    margin: 0;
+}
+
+
+/* =========================================
+   CLOSE BUTTON
+========================================= */
+
+.designs-page .lightbox-close {
+    position: absolute;
+    top: 20px;
+    right: 30px;
+    width: 45px;
+    height: 45px;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    border-radius: 50%;
+    background: transparent;
+    color: #fff;
+    font-size: 30px;
+    line-height: 1;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.designs-page .lightbox-close:hover {
+    background: #d6b900;
+    color: #222;
+    border-color: #d6b900;
+}
+
+
+/* =========================================
+   PREVIOUS / NEXT BUTTONS
+========================================= */
+
+.designs-page .lightbox-arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.08);
+    color: #fff;
+    font-size: 18px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.designs-page .lightbox-arrow:hover {
+    background: #d6b900;
+    color: #222;
+    border-color: #d6b900;
+}
+
+.designs-page .lightbox-prev {
+    left: 25px;
+}
+
+.designs-page .lightbox-next {
+    right: 25px;
+}
+
+.designs-page.lightbox-open {
+    overflow: hidden;
+}
+
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 991px) {
+
+    .designs-page .design-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 22px;
+    }
+
+    .designs-page .design-image {
+        height: 320px;
+    }
+
+    .designs-page .design-hero h1 {
+        font-size: 42px;
+    }
+
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 767px) {
+
+    .designs-page {
+        padding-top: 65px;
+    }
+
+    .designs-page .design-navbar {
+        height: 65px;
+    }
+
+    .designs-page .design-navbar .navbar-brand img {
+        height: 35px;
+    }
+
+    .designs-page .design-hero {
+        padding: 55px 0 45px;
+    }
+
+    .designs-page .design-hero h1 {
+        font-size: 35px;
+    }
+
+    .designs-page .design-hero p {
+        font-size: 13px;
+    }
+
+    .designs-page .design-gallery {
+        padding: 25px 0 60px;
+    }
+
+    .designs-page .design-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 18px 13px;
+    }
+
+    .designs-page .design-image {
+        height: 250px;
+    }
+
+    .designs-page .design-card {
+        border-radius: 10px;
+    }
+
+    .designs-page .image-hover {
+        height: 65px;
+        opacity: 1;
+    }
+
+    .designs-page .image-hover span {
+        font-size: 9px;
+        padding: 6px 12px;
+    }
+
+    .designs-page .footer p {
+        font-size: 12px;
+    }
+
+    .designs-page .design-lightbox {
+        padding: 55px 45px;
+    }
+
+    .designs-page .lightbox-prev {
+        left: 5px;
+    }
+
+    .designs-page .lightbox-next {
+        right: 5px;
+    }
+
+    .designs-page .lightbox-arrow {
+        width: 35px;
+        height: 35px;
+        font-size: 13px;
+    }
+
+}
+
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 480px) {
+
+    .designs-page .design-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .designs-page .design-image {
+        height: 340px;
+    }
+
+    .designs-page .design-lightbox {
+        padding: 55px 40px;
+    }
+
+    .designs-page .lightbox-inner img {
+        max-height: 70vh;
+    }
+
+}
+
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .designs-page *,
+    .designs-page *::before,
+    .designs-page *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+    }
+
+}
+
+
